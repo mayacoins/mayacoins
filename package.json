@@ -1,0 +1,14 @@
+{
+  "name": "maya-coin",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c blue,green \"cd apps/api && cargo run\" \"pnpm --dir apps/web dev\"",
+    "dev:api": "cd apps/api && cargo run",
+    "dev:web": "pnpm --dir apps/web dev",
+    "build": "pnpm --dir apps/web build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
